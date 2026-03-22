@@ -1,0 +1,63 @@
+/* Write your code here. */
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  font-family: 'Roboto';
+  background-image: linear-gradient(to Right, #9796f0, #fbc7d4);
+  background-size: cover;
+}
+.nav-container {
+  background-color: #ffffff33;
+  height: 15vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+.game-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.emoji-cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-left: 0;
+  list-style-type: none;
+}
+.list-button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+@media (min-width: 576px) {
+  .nav-container {
+    height: 10vh;
+  }
+}
+@media (min-width: 768px) {
+  .nav-container {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+  .game-container {
+    padding: 50px;
+  }
+}
+@media (min-width: 992px) {
+  .nav-container {
+    padding-left: 110px;
+    padding-right: 110px;
+  }
+  .game-container {
+    padding: 80px;
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}

@@ -1,0 +1,42 @@
+/* Write your code here. */
+.list-button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+.emoji-card {
+  background-color: #ffffff33;
+  border: 3px solid #ffffff30;
+  border-radius: 18px;
+  padding: 15px;
+  margin: 5px;
+}
+.image-2 {
+  height: 42px;
+  width: 42px;
+  cursor: pointer;
+}
+@media (min-width: 576px) {
+  .emoji-card {
+    padding: 25px;
+  }
+  .image-2 {
+    height: 90px;
+    width: 90px;
+  }
+}
+@media (min-width: 992px) {
+  .emoji-card {
+    padding: 35px;
+  }
+  .image-2 {
+    height: 120px;
+    width: 120px;
+  }
+}
+@media (min-width: 1200px) {
+  .image-2 {
+    height: 130px;
+    width: 130px;
+  }
+}

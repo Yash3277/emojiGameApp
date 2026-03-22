@@ -1,0 +1,120 @@
+/* Write your code here. */
+.winorlose-container {
+  background-color: #ffffff33;
+  border: 3px solid #ffffff30;
+  border-radius: 18px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+}
+.result-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.image-3 {
+  height: 170px;
+  width: 120px;
+}
+.heading {
+  color: white;
+  font-size: 28px;
+  text-align: center;
+}
+.paragraph {
+  color: white;
+  font-size: 15px;
+  text-align: center;
+  margin-bottom: 0;
+  margin-top: 0;
+  font-weight: 500;
+}
+.score {
+  color: #6a59ff;
+  font-size: 19px;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0;
+}
+.button {
+  background-color: #ffce27;
+  color: #3d3d3d;
+  border: none;
+  border-radius: 15px;
+  padding: 8px;
+  padding-left: 18px;
+  padding-right: 18px;
+  cursor: pointer;
+  outline: none;
+  font-weight: 600;
+  align-self: center;
+}
+@media (min-width: 576px) {
+  .winorlose-container {
+    width: 75%;
+  }
+}
+@media (min-width: 768px) {
+  .winorlose-container {
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 40px;
+    width: 85%;
+  }
+  .result-container {
+    order: -1;
+    margin-right: 15px;
+  }
+  .image-3 {
+    height: 370px;
+    width: 260px;
+  }
+  .heading {
+    font-size: 52px;
+  }
+  .paragraph {
+    font-size: 40px;
+  }
+  .score {
+    font-size: 50px;
+  }
+  .button {
+    font-size: 23px;
+    font-weight: 600;
+    padding: 20px;
+    padding-left: 38px;
+    padding-right: 38px;
+    border-radius: 30px;
+  }
+}
+
+@media (min-width: 992px) {
+  .winorlose-container {
+    padding: 40px;
+    width: 85%;
+  }
+  .image-3 {
+    height: 550px;
+    width: 430px;
+  }
+  .heading {
+    font-size: 75px;
+  }
+  .paragraph {
+    font-size: 52px;
+  }
+  .score {
+    font-size: 67px;
+  }
+  .button {
+    font-size: 35px;
+    padding: 20px;
+    padding-left: 38px;
+    padding-right: 38px;
+    border-radius: 38px;
+  }
+}
